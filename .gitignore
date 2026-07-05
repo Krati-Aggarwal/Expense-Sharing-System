@@ -1,0 +1,5 @@
+expense_sharing_system
+*.o
+*_data.txt
+*_members.txt
+*_report.txt
